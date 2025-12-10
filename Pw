@@ -1,0 +1,18 @@
+
+pass_str = "UNITOpython123"
+counter_var = 3
+
+while True:
+  user_input = input("Please Enter you password: ")
+  if user_input == pass_str:
+    print("Access Granted")
+    break
+  else:
+    print(f"Try Agian! you only have {counter_var} attempt left. ")
+    counter_var -= 1
+    if counter_var == 0:
+      print("You enetered the wrong password 3 times.")
+      break
+
+
+
